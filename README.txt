@@ -1,0 +1,1 @@
+Instala Expo y ejecuta: npm install && npx expo start
